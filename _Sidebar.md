@@ -1,1 +1,1 @@
-Find here some pages:
+LEGO robotics extension is an project by r4k5O on GitHub ([HERE](https://github.com/r4k5O).
