@@ -8,15 +8,4 @@ First, I show you how to use it:
 5. Click on "Run unsandboxed". This is needed for Bluetooth, which our extension uses.
 6. Now there should appear an menu point. DISCLAIMER: The extension is german, so if you wanna use it in another language, please create an pull request or an fork and translate it into YOUR language or english. Everybody can help! Thank you :-) .
 
-### Optional:
-**Add it to the menu:**
-
-If you not want to load it everytime you create a new project, there is an easy way to fix it, but you need PenguinMod for this:
-7. Do step 1 to 4, but don't click it away in step 4.
-8. Enable "Show in extension menu" or something like this.
-9. Add as title: "LEGO robotics extension".
-10. Add as description: "This extension adds new blocks for LEGO robotics models. Currently we support the NXT and the LEGO Spike Essential / Prime.".
-11. Add as banner the banner.png from the repo.
-12. Finish it. Now there will be an extension card in your extension gallery, so you can use the extension whenever you want. This only works for the browser in that you've done this, so if you wanna use other browser you must do this in every browser you use.
-
 And that's how you use it.
